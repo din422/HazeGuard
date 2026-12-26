@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_light">#121318</color>
+    <color name="text_dark">#E3E2E9</color>
+
+    <color name="light_primary">#AFC6FF</color>
+    <color name="light_on_primary">#002D6F</color>
+    <color name="light_primary_container">#19438F</color>
+    <color name="light_on_primary_container">#D9E2FF</color>
+
+    <color name="light_secondary">#FFB76B</color>
+    <color name="light_on_secondary">#472500</color>
+    <color name="light_secondary_container">#4A2800</color>
+    <color name="light_on_secondary_container">#FFDCBE</color>
+
+    <color name="light_background">#121318</color>
+    <color name="light_on_background">#E3E2E9</color>
+    <color name="light_surface">#1B1C22</color>
+    <color name="light_on_surface">#E3E2E9</color>
+    <color name="light_surface_container_low">#24252C</color>
+    <color name="light_on_surface_variant">#C4C6D0</color>
+
+    <color name="light_outline">#8E9099</color>
+    <color name="light_outline_variant">#44464F</color>
+</resources>

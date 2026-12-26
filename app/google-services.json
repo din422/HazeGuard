@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "653404402306",
+    "project_id": "hazeguard-f6c32",
+    "storage_bucket": "hazeguard-f6c32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:653404402306:android:3c663d82a398ed575cba9b",
+        "android_client_info": {
+          "package_name": "com.umpsa.hazeguard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3yIU4shrXBaBflrOlJg_RsI3EozfGeAc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:layout_marginBottom="12dp"
+            app:navigationIcon="?attr/homeAsUpIndicator"
+            app:navigationIconTint="?attr/colorOnSurface"
+            app:title="Edit Record"
+            app:titleTextColor="?attr/colorOnSurface" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp" android:text="Location Name" android:textColor="?attr/colorOnSurface" android:textSize="13sp" android:textStyle="bold" />
+        <EditText android:id="@+id/etEditLocation" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:hint="e.g. Kuantan" android:inputType="textCapWords" android:textColor="?attr/colorOnSurface" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp" android:text="State" android:textColor="?attr/colorOnSurface" android:textSize="13sp" android:textStyle="bold" />
+        <AutoCompleteTextView android:id="@+id/actvEditState" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:hint="Select state" android:inputType="textCapWords" android:textColor="?attr/colorOnSurface" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp" android:text="Date (yyyy-MM-dd)" android:textColor="?attr/colorOnSurface" android:textSize="13sp" android:textStyle="bold" />
+        <EditText android:id="@+id/etEditDate" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:hint="2026-10-19" android:textColor="?attr/colorOnSurface" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp" android:text="Time (HH:mm)" android:textColor="?attr/colorOnSurface" android:textSize="13sp" android:textStyle="bold" />
+        <EditText android:id="@+id/etEditTime" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:hint="09:00" android:textColor="?attr/colorOnSurface" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp" android:text="API Reading (0–500)" android:textColor="?attr/colorOnSurface" android:textSize="13sp" android:textStyle="bold" />
+        <EditText android:id="@+id/etEditApi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:hint="0–500" android:inputType="number" android:textColor="?attr/colorOnSurface" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp" android:text="PM2.5 (µg/m³, Optional)" android:textColor="?attr/colorOnSurface" android:textSize="13sp" android:textStyle="bold" />
+        <EditText android:id="@+id/etEditPm25" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:hint="Optional" android:inputType="numberDecimal" android:textColor="?attr/colorOnSurface" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp" android:text="PM10 (µg/m³, Optional)" android:textColor="?attr/colorOnSurface" android:textSize="13sp" android:textStyle="bold" />
+        <EditText android:id="@+id/etEditPm10" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:hint="Optional" android:inputType="numberDecimal" android:textColor="?attr/colorOnSurface" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp" android:text="Temperature (°C, Optional)" android:textColor="?attr/colorOnSurface" android:textSize="13sp" android:textStyle="bold" />
+        <EditText android:id="@+id/etEditTemp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:hint="Optional" android:inputType="numberDecimal" android:textColor="?attr/colorOnSurface" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp" android:text="Humidity (%, Optional)" android:textColor="?attr/colorOnSurface" android:textSize="13sp" android:textStyle="bold" />
+        <EditText android:id="@+id/etEditHumidity" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" android:hint="0–100 (Optional)" android:inputType="numberDecimal" android:textColor="?attr/colorOnSurface" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnUpdateRecord"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Record"
+            android:textColor="?attr/colorOnSurface"
+            app:backgroundTint="@color/light_surface_container_low" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDeleteRecord"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Delete Record"
+            android:textColor="@color/light_haze_hazardous"
+            app:strokeColor="@color/light_haze_hazardous" />
+    </LinearLayout>
+</ScrollView>
